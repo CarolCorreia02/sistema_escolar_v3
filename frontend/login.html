@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entrar • EduPortal Sistema Escolar</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/auth.js" defer></script>
+  <script src="js/login.js" defer></script>
+</head>
+<body>
+  <div class="top-bar">
+    <span>🎓 Colégio Técnico EduPortal — Gestão Escolar, Boletim Online e Emissão de Documentos</span>
+    <span>Portal Acadêmico Oficial</span>
+  </div>
+
+  <div class="auth-layout">
+    <aside class="auth-hero">
+      <div>
+        <div class="brand">
+          <span class="brand-mark">E</span>
+          <span>EduPortal</span>
+        </div>
+        <h1 style="font-size: 2.3rem; margin-top: 2rem; line-height: 1.2;">
+          Secretaria Digital, Frequência e Boletim em um só lugar.
+        </h1>
+        <p style="margin-top: 1rem; opacity: 0.9; font-size: 1rem;">
+          A Diretoria gera documentos oficiais a partir do registro acadêmico dos alunos, gerencia faltas e justificativas e publica notas online. Os estudantes acompanham seu boletim e solicitam declarações digitalmente.
+        </p>
+      </div>
+
+      <!-- SISTEMA PÚBLICO DE VERIFICAÇÃO DE DOCUMENTOS ESCOLARES -->
+      <div class="card" style="background: rgba(255,255,255,0.96); color: var(--text-main); margin-top: 2rem; margin-bottom: 0;">
+        <div class="card-title">🔍 Verificação de Autenticidade de Documentos</div>
+        <p class="card-subtitle" style="margin-bottom: 0.75rem;">
+          Possui um Comprovante de Matrícula, Declaração de Frequência ou Histórico emitido pela instituição? Informe o código de verificação impresso no documento:
+        </p>
+        <form id="form-verificar-doc" style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+          <input type="text" id="codigo-verificacao" placeholder="Ex.: EDU-2026-XXXXXX" style="flex: 1;" required>
+          <button type="submit" class="btn btn-teal">Verificar Autenticidade</button>
+        </form>
+        <div id="resultado-verificacao" hidden></div>
+      </div>
+    </aside>
+
+    <main class="auth-panel">
+      <div class="auth-box">
+        <div class="card">
+          <div class="card-title">Acesso ao Portal Escolar</div>
+          <p class="card-subtitle">Entre com suas credenciais institucionais de Diretoria ou Aluno.</p>
+
+          <div id="mensagem-login" class="alert-box" hidden></div>
+
+          <form id="form-login">
+            <div class="form-group">
+              <label for="email">E-mail Institucional</label>
+              <input type="email" id="email" placeholder="seuemail@escola.com" required>
+            </div>
+            <div class="form-group">
+              <label for="senha">Senha</label>
+              <input type="password" id="senha" placeholder="••••••••" required>
+            </div>
+            <button type="submit" id="btn-entrar" class="btn btn-primary btn-block">Entrar no Portal</button>
+          </form>
+
+          <p style="text-align: center; margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--border-color); font-size: 0.88rem;">
+            Ainda não possui conta? <a href="cadastro.html" style="color: var(--terracotta); font-weight: 700;">Criar conta institucional</a>
+          </p>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
